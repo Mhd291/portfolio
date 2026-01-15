@@ -1,0 +1,12 @@
+{
+  "home": "Home",
+  "about": "About",
+  "skills": "Skills",
+  "experience": "Experience",
+  "projects": "Projects",
+  "contact": "Contact",
+  "download_cv": "Download CV",
+  "contact_me": "Contact Me",
+  "subtitle": "Flutter Developer • Software Engineer",
+  "description": "I build scalable mobile, web & desktop applications with clean architecture and modern technologies."
+}
